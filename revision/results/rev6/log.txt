@@ -1,0 +1,26 @@
+Tushabe 569 images; grouping ...
+280 sources
+
+==============================================================================
+E2  BOX TEST
+   labelled copy: /kaggle/input/datasets/philominajenifer/tushabe/Tushabe
+   567 matched images; box masks found on 418 of 420 sickle images
+   building modified images ...
+   grey   trained on boxed (labelled copy):
+      remove boxes: dP(sickle) -0.154 [-0.160 to -0.148]   control -0.000
+      add boxes to normals: dP(sickle) +0.243 [0.232 to 0.254]   control +0.000
+      normals called sickle: 0.346 -> 0.894 with boxes (control 0.343)
+   grey   trained on unboxed (unlabelled copy):
+      remove boxes: dP(sickle) -0.010 [-0.012 to -0.009]   control -0.000
+      add boxes to normals: dP(sickle) +0.046 [0.042 to 0.050]   control -0.000
+      normals called sickle: 0.597 -> 0.693 with boxes (control 0.599)
+   colour trained on boxed (labelled copy):
+      remove boxes: dP(sickle) -0.017 [-0.019 to -0.016]   control -0.000
+      add boxes to normals: dP(sickle) +0.048 [0.044 to 0.053]   control -0.001
+      normals called sickle: 0.680 -> 0.827 with boxes (control 0.683)
+   colour trained on unboxed (unlabelled copy):
+      remove boxes: dP(sickle) +0.005 [0.004 to 0.006]   control +0.000
+      add boxes to normals: dP(sickle) +0.008 [0.006 to 0.010]   control -0.001
+      normals called sickle: 0.751 -> 0.780 with boxes (control 0.747)
+wrote Fig_box_test_examples
+wrote Fig_label_conflicts

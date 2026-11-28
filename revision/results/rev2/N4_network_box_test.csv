@@ -1,0 +1,5 @@
+model,trained_on,test,dP_mean,control_dP_mean,wilcoxon_p,called_sickle_before,called_sickle_after,called_sickle_control,n
+resnet18,unboxed copy (N1 source-held runs),boxes added to normals,0.115,0.009,1.5671925273862713e-112,0.093,0.176,0.098,735
+efficientnet_b0,unboxed copy (N1 source-held runs),boxes added to normals,0.066,0.014,1.5318077256351533e-89,0.06,0.101,0.068,735
+resnet18,boxed copy,boxes removed from sickle,-0.854,-0.0,1.8611672933930476e-138,0.998,0.071,0.998,836
+resnet18,boxed copy,boxes added to normals,0.969,0.025,5.829943355212149e-50,0.007,0.98,0.034,294

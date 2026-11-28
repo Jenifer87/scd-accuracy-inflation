@@ -1,0 +1,13 @@
+corpus,unit,split,threshold,participant,true,called,mean_prob
+erythroSight,participant,naive,0.50 on mean tile probability,N001,0,0,0.001
+erythroSight,participant,naive,0.50 on mean tile probability,N002,0,0,0.013
+erythroSight,participant,naive,0.50 on mean tile probability,N003,0,0,0.005
+erythroSight,participant,naive,0.50 on mean tile probability,SCD001,1,1,0.986
+erythroSight,participant,naive,0.50 on mean tile probability,SCD002,1,1,0.999
+erythroSight,participant,naive,0.50 on mean tile probability,SCD003,1,1,0.984
+erythroSight,participant,participant-held,0.50 on mean tile probability,N001,0,0,0.202
+erythroSight,participant,participant-held,0.50 on mean tile probability,N002,0,1,0.669
+erythroSight,participant,participant-held,0.50 on mean tile probability,N003,0,0,0.096
+erythroSight,participant,participant-held,0.50 on mean tile probability,SCD001,1,1,0.958
+erythroSight,participant,participant-held,0.50 on mean tile probability,SCD002,1,1,0.979
+erythroSight,participant,participant-held,0.50 on mean tile probability,SCD003,1,1,0.624

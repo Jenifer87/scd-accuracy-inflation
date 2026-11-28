@@ -1,0 +1,9 @@
+threshold,split,TP,FN,FP,TN,FNR,FPR,corpus,unit
+0.50,naive,412,10,80,67,0.024,0.544,Tushabe,image
+0.50,source-held,412,10,88,59,0.024,0.599,Tushabe,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,Tushabe,image
+naive-90%-sens (0.660),source-held,373,49,31,116,0.116,0.211,Tushabe,image
+0.50,naive,11,13,5,32,0.542,0.135,RedTell,image
+0.50,source-held,12,12,5,32,0.5,0.135,RedTell,image
+naive-90%-sens (0.270),naive,22,2,12,25,0.083,0.324,RedTell,image
+naive-90%-sens (0.270),source-held,22,2,32,5,0.083,0.865,RedTell,image

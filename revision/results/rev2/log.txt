@@ -1,0 +1,37 @@
+device cuda  size 320  epochs 10  seeds [0, 1, 2, 3, 4]
+grouping Tushabe (128 px, 0.55, mutual top-3) ...
+RedTell: 61 images, 49 sources
+Tushabe: 569 images, 280 sources
+boxes: 567 matched images, line masks on 418 sickle images
+   RedTell  resnet18         seed 0: naive 0.984  source-held 0.973  diff +0.011  (37s)
+   RedTell  resnet18         seed 1: naive 0.932  source-held 0.988  diff -0.055  (33s)
+   RedTell  resnet18         seed 2: naive 1.000  source-held 0.976  diff +0.024  (34s)
+   RedTell  resnet18         seed 3: naive 0.943  source-held 0.981  diff -0.038  (35s)
+   RedTell  resnet18         seed 4: naive 0.993  source-held 0.997  diff -0.003  (35s)
+   => RedTell resnet18: difference -0.012 95% CI [-0.054, +0.029]  paired t p = 0.7737
+   RedTell  efficientnet_b0  seed 0: naive 0.957  source-held 0.958  diff -0.001  (52s)
+   RedTell  efficientnet_b0  seed 1: naive 0.828  source-held 0.856  diff -0.028  (52s)
+   RedTell  efficientnet_b0  seed 2: naive 0.875  source-held 0.865  diff +0.010  (52s)
+   RedTell  efficientnet_b0  seed 3: naive 0.892  source-held 0.913  diff -0.021  (52s)
+   RedTell  efficientnet_b0  seed 4: naive 0.941  source-held 0.891  diff +0.051  (52s)
+   => RedTell efficientnet_b0: difference +0.002 95% CI [-0.037, +0.041]  paired t p = 0.4458
+   Tushabe  resnet18         seed 0: naive 0.976  source-held 0.946  diff +0.030  (311s)
+   Tushabe  resnet18         seed 1: naive 0.979  source-held 0.961  diff +0.018  (311s)
+   Tushabe  resnet18         seed 2: naive 0.964  source-held 0.949  diff +0.015  (311s)
+   Tushabe  resnet18         seed 3: naive 0.968  source-held 0.962  diff +0.007  (311s)
+   Tushabe  resnet18         seed 4: naive 0.976  source-held 0.950  diff +0.027  (311s)
+   => Tushabe resnet18: difference +0.019 95% CI [+0.008, +0.031]  paired t p = 0.0049
+   Tushabe  efficientnet_b0  seed 0: naive 0.972  source-held 0.959  diff +0.013  (470s)
+   Tushabe  efficientnet_b0  seed 1: naive 0.974  source-held 0.961  diff +0.014  (471s)
+   Tushabe  efficientnet_b0  seed 2: naive 0.969  source-held 0.957  diff +0.012  (470s)
+   Tushabe  efficientnet_b0  seed 3: naive 0.971  source-held 0.962  diff +0.009  (470s)
+   Tushabe  efficientnet_b0  seed 4: naive 0.973  source-held 0.967  diff +0.005  (471s)
+   => Tushabe efficientnet_b0: difference +0.011 95% CI [+0.006, +0.015]  paired t p = 0.0012
+   LR check 3e-05: naive 0.974  source-held 0.957  diff +0.017  (308s)
+   LR check 3e-04: naive 0.959  source-held 0.945  diff +0.014  (308s)
+
+N4  ResNet-18 trained on the BOXED copy
+   seed 0: AUC on boxed copy 1.000 (163s)
+   seed 1: AUC on boxed copy 1.000 (163s)
+   boxes removed from sickle: dP -0.854  control -0.000  called sickle 0.998 -> 0.071
+   boxes added to normals: dP +0.969  control +0.025  called sickle 0.007 -> 0.980

@@ -1,0 +1,50 @@
+Tushabe (unlabelled copy): /kaggle/input/datasets/philominajenifer/biomorphnet-scd-datasets/Tushabe  569 images
+   grouping at 128 px, threshold 0.55, mutual top-3 ...
+   280 sources (submitted analysis: 280)
+
+==============================================================================
+E1/E7  Tushabe: 569 images, 280 sources
+   grey   rf: naive 0.909  held 0.882  difference +0.027  95% CI [+0.013, +0.090]  p = 0.0100  (B = 200)
+   grey   lr: naive 0.835  held 0.792  difference +0.043  95% CI [+0.004, +0.121]  p = 0.0198  (B = 100)
+   colour rf: naive 0.811  held 0.777  difference +0.034  95% CI [-0.011, +0.094]  p = 0.0792  (B = 100)
+   colour lr: naive 0.855  held 0.765  difference +0.090  95% CI [+0.056, +0.156]  p = 0.0099  (B = 100)
+
+RedTell: 61 images, 49 sources by byte identity (submitted analysis: 49)
+
+==============================================================================
+E1/E7  RedTell: 61 images, 49 sources
+   grey   rf: naive 0.826  held 0.726  difference +0.101  95% CI [-0.027, +0.382]  p = 0.0547  (B = 200)
+   grey   lr: naive 0.790  held 0.699  difference +0.090  95% CI [-0.057, +0.290]  p = 0.1386  (B = 100)
+   colour rf: naive 0.745  held 0.660  difference +0.085  95% CI [-0.037, +0.415]  p = 0.0594  (B = 100)
+   colour lr: naive 0.646  held 0.618  difference +0.029  95% CI [-0.125, +0.367]  p = 0.1584  (B = 100)
+erythroSight not attached -- skipped
+
+==============================================================================
+E2  BOX TEST
+   labelled copy: /kaggle/input/datasets/philominajenifer/tushabe/Tushabe
+   567 matched images; box masks found on 418 of 420 sickle images
+   building modified images ...
+   grey   trained on boxed (labelled copy):
+      remove boxes: dP(sickle) -0.154 [-0.160 to -0.148]   control -0.000
+      add boxes to normals: dP(sickle) +0.250 [0.238 to 0.262]   control +0.002
+      normals called sickle: 0.346 -> 0.839 with boxes (control 0.348)
+   grey   trained on unboxed (unlabelled copy):
+      remove boxes: dP(sickle) -0.010 [-0.012 to -0.008]   control -0.000
+      add boxes to normals: dP(sickle) +0.087 [0.081 to 0.093]   control +0.000
+      normals called sickle: 0.597 -> 0.799 with boxes (control 0.604)
+   colour trained on boxed (labelled copy):
+      remove boxes: dP(sickle) -0.017 [-0.019 to -0.016]   control -0.000
+      add boxes to normals: dP(sickle) +0.072 [0.066 to 0.077]   control -0.001
+      normals called sickle: 0.680 -> 0.887 with boxes (control 0.678)
+   colour trained on unboxed (unlabelled copy):
+      remove boxes: dP(sickle) +0.005 [0.004 to 0.006]   control +0.000
+      add boxes to normals: dP(sickle) +0.013 [0.010 to 0.015]   control -0.002
+      normals called sickle: 0.751 -> 0.804 with boxes (control 0.744)
+
+==============================================================================
+E3  RESOLUTION TEST
+   native-resolution sickle: 136   1,000-px sickle: 283
+   grey  : native -> 1,000 px  dP(sickle) -0.001 [-0.003 to 0.001]   round-trip control +0.001
+           native images called sickle at 0.5: 0.922 -> 0.924
+   colour: native -> 1,000 px  dP(sickle) +0.000 [-0.000 to 0.001]   round-trip control +0.000
+           native images called sickle at 0.5: 0.869 -> 0.876

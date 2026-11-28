@@ -1,0 +1,25 @@
+threshold,split,TP,FN,FP,TN,FNR,FPR,corpus,unit
+0.50,naive,412,10,80,67,0.024,0.544,G1 0.55 mutual (submitted),image
+0.50,source-held,412,10,88,59,0.024,0.599,G1 0.55 mutual (submitted),image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G1 0.55 mutual (submitted),image
+naive-90%-sens (0.660),source-held,373,49,31,116,0.116,0.211,G1 0.55 mutual (submitted),image
+0.50,naive,412,10,80,67,0.024,0.544,G2 G1 + audited repeats,image
+0.50,source-held,411,11,84,63,0.026,0.571,G2 G1 + audited repeats,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G2 G1 + audited repeats,image
+naive-90%-sens (0.660),source-held,369,53,32,115,0.126,0.218,G2 G1 + audited repeats,image
+0.50,naive,412,10,80,67,0.024,0.544,G2b G1 + audited repeats with similarity >= 0.30,image
+0.50,source-held,411,11,89,58,0.026,0.605,G2b G1 + audited repeats with similarity >= 0.30,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G2b G1 + audited repeats with similarity >= 0.30,image
+naive-90%-sens (0.660),source-held,371,51,33,114,0.121,0.224,G2b G1 + audited repeats with similarity >= 0.30,image
+0.50,naive,412,10,80,67,0.024,0.544,G3 0.45 mutual,image
+0.50,source-held,409,13,89,58,0.031,0.605,G3 0.45 mutual,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G3 0.45 mutual,image
+naive-90%-sens (0.660),source-held,370,52,33,114,0.123,0.224,G3 0.45 mutual,image
+0.50,naive,412,10,80,67,0.024,0.544,G4 0.55 no mutual rule,image
+0.50,source-held,411,11,87,60,0.026,0.592,G4 0.55 no mutual rule,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G4 0.55 no mutual rule,image
+naive-90%-sens (0.660),source-held,360,62,36,111,0.147,0.245,G4 0.55 no mutual rule,image
+0.50,naive,412,10,80,67,0.024,0.544,G5 0.45 no mutual rule + audited,image
+0.50,source-held,411,11,92,55,0.026,0.626,G5 0.45 no mutual rule + audited,image
+naive-90%-sens (0.660),naive,380,42,29,118,0.1,0.197,G5 0.45 no mutual rule + audited,image
+naive-90%-sens (0.660),source-held,362,60,31,116,0.142,0.211,G5 0.45 no mutual rule + audited,image

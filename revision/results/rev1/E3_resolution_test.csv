@@ -1,0 +1,3 @@
+features,native_to_1000_dP_mean,native_to_1000_dP_CI,roundtrip_control_dP_mean,roundtrip_control_dP_CI,native_sens_at_0.5_before,native_sens_at_0.5_after,mannwhitney_p_vs_control,n_native,n_control
+grey,-0.001,-0.003 to 0.001,0.001,-0.000 to 0.001,0.922,0.924,0.3169399927007357,680,1415
+colour,0.0,-0.000 to 0.001,0.0,-0.000 to 0.000,0.869,0.876,0.8207878358905253,680,1415

@@ -1,0 +1,9 @@
+corpus,features,learner,naive,held,difference,naive_CI,held_CI,difference_CI_lo,difference_CI_hi,p_one_sided,bootstrap_replicates,fold_assignments
+Tushabe,grey,rf,0.909,0.882,0.027,0.851 to 0.935,0.794 to 0.898,0.013,0.09,0.01,200,20
+Tushabe,grey,lr,0.835,0.792,0.043,0.765 to 0.882,0.680 to 0.850,0.004,0.121,0.0198,100,20
+Tushabe,colour,rf,0.811,0.777,0.034,0.719 to 0.836,0.639 to 0.796,-0.011,0.094,0.0792,100,20
+Tushabe,colour,lr,0.855,0.765,0.09,0.784 to 0.901,0.658 to 0.805,0.056,0.156,0.0099,100,20
+RedTell,grey,rf,0.826,0.726,0.101,0.608 to 0.926,0.339 to 0.870,-0.027,0.382,0.0547,200,20
+RedTell,grey,lr,0.79,0.699,0.09,0.559 to 0.928,0.407 to 0.887,-0.057,0.29,0.1386,100,20
+RedTell,colour,rf,0.745,0.66,0.085,0.540 to 0.874,0.325 to 0.789,-0.037,0.415,0.0594,100,20
+RedTell,colour,lr,0.646,0.618,0.029,0.401 to 0.801,0.253 to 0.746,-0.125,0.367,0.1584,100,20

@@ -1,0 +1,6 @@
+Morphology_CSV found at: /kaggle/input/datasets/philominajenifer/multimodal-data/Morphology_CSV
+
+==============================================================================
+E1/E7  erythroSight: 1224 tiles, 6 participants
+   rf: naive 1.000  participant-held 0.903 (all 6 partitions 0.833-0.997)  permutation p = 0.100 (smallest attainable 0.050)
+   lr: naive 1.000  participant-held 0.986 (all 6 partitions 0.973-1.000)  permutation p = 0.100 (smallest attainable 0.050)

@@ -1,0 +1,5 @@
+features,trained_on,remove_boxes_dP_mean,remove_boxes_dP_CI,remove_control_dP_mean,remove_vs_control_wilcoxon_p,add_boxes_dP_mean,add_boxes_dP_CI,add_control_dP_mean,add_vs_control_wilcoxon_p,normals_called_sickle_before,normals_called_sickle_with_boxes,normals_called_sickle_with_control,n_sickle_tests,n_normal_tests
+grey,boxed (labelled copy),-0.154,-0.160 to -0.148,-0.0,0.0,0.243,0.232 to 0.254,0.0,2.2186756274060145e-119,0.346,0.894,0.343,2090,735
+grey,unboxed (unlabelled copy),-0.01,-0.012 to -0.009,-0.0,2.4156975129976034e-46,0.046,0.042 to 0.050,-0.0,5.4741110492843874e-86,0.597,0.693,0.599,2090,735
+colour,boxed (labelled copy),-0.017,-0.019 to -0.016,-0.0,1.0058091270634175e-91,0.048,0.044 to 0.053,-0.001,6.697201632390309e-88,0.68,0.827,0.683,2090,735
+colour,unboxed (unlabelled copy),0.005,0.004 to 0.006,0.0,1.1981651526413187e-20,0.008,0.006 to 0.010,-0.001,2.3458689530743002e-18,0.751,0.78,0.747,2090,735

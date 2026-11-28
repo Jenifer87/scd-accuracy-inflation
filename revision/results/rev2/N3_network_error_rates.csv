@@ -1,0 +1,9 @@
+corpus,model,threshold,split,TP,FN,FP,TN,FNR,FPR
+RedTell,resnet18,0.823,naive,22,2,0,37,0.083,0.0
+RedTell,resnet18,0.823,source-held,23,1,0,37,0.042,0.0
+RedTell,efficientnet_b0,0.484,naive,22,2,8,29,0.083,0.216
+RedTell,efficientnet_b0,0.484,source-held,22,2,8,29,0.083,0.216
+Tushabe,resnet18,0.711,naive,380,42,5,142,0.1,0.034
+Tushabe,resnet18,0.711,source-held,358,64,5,142,0.152,0.034
+Tushabe,efficientnet_b0,0.635,naive,380,42,4,143,0.1,0.027
+Tushabe,efficientnet_b0,0.635,source-held,363,59,6,141,0.14,0.041

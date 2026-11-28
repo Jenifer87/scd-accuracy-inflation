@@ -1,0 +1,3 @@
+corpus,model,lr,seed,naive,held,difference
+Tushabe,resnet18,3e-05,0,0.974,0.957,0.017
+Tushabe,resnet18,0.0003,0,0.959,0.945,0.014
